@@ -1,0 +1,1 @@
+<div class="bg-red text-white p-4">Hello UnoCSS</div>
